@@ -98,32 +98,31 @@ Mở MongoDB Compass và chọn:
 
 ### 8.1. Mã nguồn bai04.js
 
-![MaNguon](images/01_Code.png)
+![MaNguon](IMAGE/01_Code.png)
 
 ### 8.2. Cài đặt thư viện MongoDB
 
-![CaiDatMongoDB](images/02_CaiDatMongoDB.png)
+![CaiDatMongoDB](IMAGE/02_CaiDatMongoDB.png)
 
 ### 8.3. Kết nối MongoDB thành công
 
-![KetNoiMongoDB](images/03_KetNoiMongoDB.png)
+![KetNoiMongoDB](IMAGE/03_KetNoiMongoDB.png)
 
 ### 8.4. Thêm thành công 3 sinh viên
 
-![ThemSinhVien](images/04_ThemSinhVien.png)
+![ThemSinhVien](IMAGE/04_ThemSinhVien.png)
 
 ### 8.5. Hiển thị danh sách sinh viên
 
-![DanhSachSinhVien](images/05_DanhSachSinhVien.png)
+![DanhSachSinhVien](IMAGE/05_DanhSachSinhVien.png)
 
 ### 8.6. Kiểm tra dữ liệu trong MongoDB Compass
 
-![MongoDBCompass](images/06_MongoDBCompass.png)
+![MongoDBCompass](IMAGE/06_MongoDBCompass.png)
 
 ### 8.7. Kết quả cuối cùng
 
-![KetQua](images/07_KetQua.png)
-
+![KetQua](IMAGE/07_KetQua.png)
 ## 9. Các hàm sử dụng
 
 | Hàm | Chức năng |
