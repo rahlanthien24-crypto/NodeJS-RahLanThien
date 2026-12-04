@@ -362,8 +362,8 @@ https://github.com/rahlanthien24-crypto/NodeJS-RahLanThien/tree/main/Bai04/Bt02
 ### 9.4. Kết quả triển khai
 
 - **Dịch vụ hosting:** Render
-- **Trạng thái:** Chưa xác nhận Bt02 triển khai thành công.
-- **Link website online:** Bổ sung sau khi triển khai.
+- **Trạng thái:** Deploy succeeded – Live
+- **Link website online:** https://product-store-bt02.onrender.com
 
 ### 9.5. Hình ảnh minh chứng Render
 
