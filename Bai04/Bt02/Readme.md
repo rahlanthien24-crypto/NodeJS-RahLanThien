@@ -374,8 +374,7 @@ Sau khi triển khai thành công, lưu ảnh với tên:
 Ảnh được đặt trong thư mục `images`.
 
 Đường dẫn ảnh sẽ sử dụng:
-
-`![Website PRODUCT STORE trên Render](images/10_HostingRender.png)`
+![Website PRODUCT STORE trên Render](images/10_HostingRender.png)
 
 ## 10. Kết luận
 
