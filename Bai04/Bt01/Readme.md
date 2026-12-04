@@ -230,46 +230,28 @@ Mã nguồn CSS sử dụng để thiết kế giao diện và menu điều hư�
 
 # PHẦN II – KHẢO SÁT VÀ TRIỂN KHAI HOSTING
 
-## 9. Khảo sát dịch vụ hosting
 
-Ba dịch vụ được lựa chọn để khảo sát:
+### Kết quả triển khai hosting
 
-| Dịch vụ | Website | Khả năng triển khai Node.js |
-|---|---|---|
-| Render | https://render.com | Hỗ trợ ứng dụng Node.js/Express |
-| Koyeb | https://www.koyeb.com | Hỗ trợ triển khai ứng dụng Node.js |
-| Vercel | https://vercel.com | Hỗ trợ Node.js dưới dạng Functions |
+- **Dịch vụ hosting:** Render
+- **Trạng thái:** Triển khai thành công (Live)
+- **Ngôn ngữ:** Node.js
+- **Root Directory:** `Bai04/Bt01`
+- **Build Command:** `npm install`
+- **Start Command:** `node app.js`
 
-### 9.1. Render
+**Link website online:**
 
-- Có khả năng triển khai ứng dụng Express.
-- Có thể kết nối với repository GitHub.
-- Hỗ trợ cấu hình lệnh cài đặt và khởi động.
-- Cần kiểm tra điều kiện và giới hạn gói miễn phí tại thời điểm triển khai.
+https://nodejs-rahlanthien.onrender.com
 
-### 9.2. Koyeb
+**Link mã nguồn GitHub:**
 
-- Hỗ trợ triển khai ứng dụng Node.js.
-- Có thể triển khai từ mã nguồn GitHub.
-- Hỗ trợ cấu hình môi trường chạy.
-- Cần kiểm tra điều kiện tài khoản và gói miễn phí hiện hành.
+https://github.com/rahlanthien24-crypto/NodeJS-RahLanThien/tree/main/Bai04/Bt01
 
-### 9.3. Vercel
+### Hình ảnh triển khai
 
-- Hỗ trợ Node.js Functions.
-- Có thể kết nối với GitHub.
-- Phù hợp với mô hình serverless.
-- Ứng dụng Express sử dụng server chạy liên tục có thể cần điều chỉnh cấu trúc để triển khai.
+![Website chạy trên Render](images/09_HostingRender.png)
 
-### 9.4. Lựa chọn hosting
-
-**Dịch vụ dự kiến lựa chọn:** Render.
-
-**Lý do:** Phù hợp với cấu trúc ứng dụng Express hiện tại và hỗ trợ triển khai mã nguồn từ GitHub.
-
-**Trạng thái lựa chọn:** Chờ kiểm tra và triển khai thực tế.
-
----
 
 ## 10. Hướng dẫn triển khai website
 
