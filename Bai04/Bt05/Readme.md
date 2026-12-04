@@ -160,6 +160,9 @@ http://localhost:3000/books
 
 ![Cấu trúc MVC](images/11_CodeMVC.png)
 
+### 8.12. Triển khai ứng dụng trên Render
+![Hosting Render](images/12_HostingRender.png)
+
 ## 9. Kiểm thử với 3 bạn học
 
 Phần này sẽ được cập nhật sau khi chia sẻ ứng dụng và nhận phản hồi thực tế.
