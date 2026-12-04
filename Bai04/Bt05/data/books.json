@@ -1,0 +1,99 @@
+
+[
+  {
+    "id": "S001",
+    "name": "Lập trình JavaScript cơ bản",
+    "author": "Nguyễn Văn Minh",
+    "category": "Công nghệ thông tin",
+    "year": 2022,
+    "quantity": 12
+  },
+  {
+    "id": "S002",
+    "name": "Node.js từ cơ bản đến nâng cao",
+    "author": "Trần Quốc Bảo",
+    "category": "Công nghệ thông tin",
+    "year": 2023,
+    "quantity": 8
+  },
+  {
+    "id": "S003",
+    "name": "Học HTML và CSS",
+    "author": "Lê Thanh Hải",
+    "category": "Công nghệ thông tin",
+    "year": 2021,
+    "quantity": 15
+  },
+  {
+    "id": "S004",
+    "name": "Cơ sở dữ liệu MongoDB",
+    "author": "Phạm Minh Anh",
+    "category": "Công nghệ thông tin",
+    "year": 2024,
+    "quantity": 7
+  },
+  {
+    "id": "S005",
+    "name": "React Native thực hành",
+    "author": "Nguyễn Hoàng Nam",
+    "category": "Công nghệ thông tin",
+    "year": 2024,
+    "quantity": 10
+  },
+  {
+    "id": "S006",
+    "name": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "category": "Kỹ năng sống",
+    "year": 2020,
+    "quantity": 20
+  },
+  {
+    "id": "S007",
+    "name": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "category": "Văn học",
+    "year": 2018,
+    "quantity": 9
+  },
+  {
+    "id": "S008",
+    "name": "Dế Mèn Phiêu Lưu Ký",
+    "author": "Tô Hoài",
+    "category": "Văn học",
+    "year": 2019,
+    "quantity": 18
+  },
+  {
+    "id": "S009",
+    "name": "Tư Duy Nhanh Và Chậm",
+    "author": "Daniel Kahneman",
+    "category": "Kỹ năng sống",
+    "year": 2021,
+    "quantity": 6
+  },
+  {
+    "id": "S010",
+    "name": "Lịch Sử Việt Nam",
+    "author": "Nhiều tác giả",
+    "category": "Lịch sử",
+    "year": 2020,
+    "quantity": 14
+  },
+  {
+    "id": "S011",
+    "name": "Khoa Học Vũ Trụ",
+    "author": "Trần Đức Long",
+    "category": "Khoa học",
+    "year": 2023,
+    "quantity": 11
+  },
+  {
+    "id": "S012",
+    "name": "Python Cho Người Mới",
+    "author": "Đỗ Minh Khoa",
+    "category": "Công nghệ thông tin",
+    "year": 2025,
+    "quantity": 13
+  }
+]

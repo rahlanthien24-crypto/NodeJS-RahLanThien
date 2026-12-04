@@ -1,0 +1,127 @@
+
+<%- include('partials/header') %>
+
+<div class="page-heading">
+  <span class="eyebrow">
+    <%= isEdit ? 'EDIT BOOK' : 'ADD NEW BOOK' %>
+  </span>
+
+  <h1><%= title %></h1>
+
+  <p>
+    <%= isEdit
+      ? 'Cập nhật thông tin sách trong hệ thống.'
+      : 'Nhập thông tin để thêm sách mới vào thư viện.' %>
+  </p>
+</div>
+
+<section class="form-card">
+
+  <% if (errors.length > 0) { %>
+    <div class="alert danger">
+      <strong>Vui lòng kiểm tra:</strong>
+      <ul>
+        <% errors.forEach(error => { %>
+          <li><%= error %></li>
+        <% }) %>
+      </ul>
+    </div>
+  <% } %>
+
+  <form
+    method="POST"
+    action="<%= isEdit ? '/books/' + book.id + '/edit' : '/books/new' %>"
+  >
+
+    <div class="form-grid">
+
+      <div class="field">
+        <label for="id">Mã sách</label>
+        <input
+          id="id"
+          name="id"
+          maxlength="20"
+          value="<%= book.id || '' %>"
+          placeholder="Ví dụ: S013"
+          <%= isEdit ? 'readonly' : 'required' %>
+        >
+      </div>
+
+      <div class="field">
+        <label for="name">Tên sách</label>
+        <input
+          id="name"
+          name="name"
+          maxlength="150"
+          value="<%= book.name || '' %>"
+          placeholder="Nhập tên sách"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="author">Tác giả</label>
+        <input
+          id="author"
+          name="author"
+          maxlength="100"
+          value="<%= book.author || '' %>"
+          placeholder="Nhập tác giả"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="category">Thể loại</label>
+        <input
+          id="category"
+          name="category"
+          maxlength="100"
+          value="<%= book.category || '' %>"
+          placeholder="Ví dụ: Công nghệ thông tin"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="year">Năm xuất bản</label>
+        <input
+          id="year"
+          name="year"
+          type="number"
+          min="1450"
+          max="2100"
+          step="1"
+          value="<%= book.year ?? '' %>"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="quantity">Số lượng</label>
+        <input
+          id="quantity"
+          name="quantity"
+          type="number"
+          min="0"
+          step="1"
+          value="<%= book.quantity ?? '' %>"
+          required
+        >
+      </div>
+
+    </div>
+
+    <div class="button-group">
+      <button class="btn" type="submit">
+        <%= isEdit ? 'Lưu thay đổi' : '+ Thêm sách' %>
+      </button>
+
+      <a class="btn btn-muted" href="/books">
+        Hủy bỏ
+      </a>
+    </div>
+  </form>
+</section>
+
+<%- include('partials/footer') %>

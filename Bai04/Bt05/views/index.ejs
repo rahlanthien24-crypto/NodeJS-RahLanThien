@@ -1,0 +1,133 @@
+
+<%- include('partials/header') %>
+
+<section class="hero">
+  <span class="eyebrow">LIBRARY MANAGEMENT SYSTEM</span>
+  <h1>Quản lý thư viện thông minh</h1>
+  <p>
+    Quản lý, tìm kiếm và cập nhật sách
+    nhanh chóng với THIÊN LIBRARY.
+  </p>
+  <a href="/books/new" class="btn btn-white">
+    + Thêm sách mới
+  </a>
+</section>
+
+<section class="stats">
+  <div class="stat-card">
+    <span>Tổng đầu sách</span>
+    <strong><%= total %></strong>
+  </div>
+
+  <div class="stat-card">
+    <span>Kết quả hiển thị</span>
+    <strong><%= books.length %></strong>
+  </div>
+
+  <div class="stat-card">
+    <span>Hệ thống</span>
+    <strong class="active-status">Hoạt động</strong>
+  </div>
+</section>
+
+<% if (message === 'added') { %>
+  <div class="alert success">Đã thêm sách thành công!</div>
+<% } %>
+
+<% if (message === 'updated') { %>
+  <div class="alert success">Đã cập nhật sách thành công!</div>
+<% } %>
+
+<% if (message === 'deleted') { %>
+  <div class="alert success">Đã xóa sách thành công!</div>
+<% } %>
+
+<section class="content-card">
+  <div class="section-top">
+    <div>
+      <h2>Danh sách sách</h2>
+      <p>Thông tin các đầu sách trong thư viện.</p>
+    </div>
+
+    <a href="/books/new" class="btn">
+      + Thêm sách
+    </a>
+  </div>
+
+  <form action="/books" method="GET" class="search-form">
+    <input
+      type="search"
+      name="q"
+      placeholder="Tìm tên, tác giả, thể loại, mã sách..."
+      value="<%= keyword %>"
+    >
+
+    <button type="submit" class="btn">Tìm kiếm</button>
+    <a href="/books" class="btn btn-muted">Xóa lọc</a>
+  </form>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Mã</th>
+          <th>Tên sách</th>
+          <th>Tác giả</th>
+          <th>Thể loại</th>
+          <th>Năm</th>
+          <th>SL</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <% books.forEach(book => { %>
+          <tr>
+            <td><strong><%= book.id %></strong></td>
+            <td class="book-name"><%= book.name %></td>
+            <td><%= book.author %></td>
+            <td>
+              <span class="category">
+                <%= book.category %>
+              </span>
+            </td>
+            <td><%= book.year %></td>
+            <td><%= book.quantity %></td>
+            <td>
+              <div class="actions">
+                <a class="action view"
+                   href="/books/<%= book.id %>">
+                  Xem
+                </a>
+
+                <a class="action edit"
+                   href="/books/<%= book.id %>/edit">
+                  Sửa
+                </a>
+
+                <form
+                  action="/books/<%= book.id %>/delete"
+                  method="POST"
+                  onsubmit="return confirm('Bạn chắc chắn muốn xóa sách này?')"
+                >
+                  <button class="action delete" type="submit">
+                    Xóa
+                  </button>
+                </form>
+              </div>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+
+  <% if (books.length === 0) { %>
+    <div class="empty">
+      <h3>Không tìm thấy sách</h3>
+      <p>Hãy thử tìm với từ khóa khác.</p>
+    </div>
+  <% } %>
+</section>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,55 @@
+
+<%- include('partials/header') %>
+
+<div class="page-heading">
+  <span class="eyebrow">BOOK DETAILS</span>
+  <h1>Chi tiết sách</h1>
+  <p>Thông tin đầy đủ về quyển sách đã chọn.</p>
+</div>
+
+<section class="detail-card">
+  <div class="book-cover">📖</div>
+
+  <div class="detail-info">
+    <span class="category"><%= book.category %></span>
+
+    <h2><%= book.name %></h2>
+
+    <div class="info-line">
+      <span>Mã sách</span>
+      <strong><%= book.id %></strong>
+    </div>
+
+    <div class="info-line">
+      <span>Tác giả</span>
+      <strong><%= book.author %></strong>
+    </div>
+
+    <div class="info-line">
+      <span>Thể loại</span>
+      <strong><%= book.category %></strong>
+    </div>
+
+    <div class="info-line">
+      <span>Năm xuất bản</span>
+      <strong><%= book.year %></strong>
+    </div>
+
+    <div class="info-line">
+      <span>Số lượng</span>
+      <strong><%= book.quantity %> quyển</strong>
+    </div>
+
+    <div class="button-group">
+      <a href="/books/<%= book.id %>/edit" class="btn">
+        Chỉnh sửa sách
+      </a>
+
+      <a href="/books" class="btn btn-muted">
+        ← Quay lại
+      </a>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
