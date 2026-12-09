@@ -169,31 +169,31 @@ Các trạng thái:
 
 Kiểm thử `GET /api/tasks`, trả về JSON và mã HTTP 200 OK.
 
-![GET danh sách](evidence/01_GET_DanhSach.png)
+![GET danh sách](images/01_GET_DanhSach.png)
 
 ### Ảnh 02 – POST thêm công việc
 
 Gửi dữ liệu JSON bằng Postman, thêm thành công với mã HTTP 201 Created.
 
-![POST thêm công việc](evidence/02_POST_ThemCongViec.png)
+![POST thêm công việc](images/02_POST_ThemCongViec.png)
 
 ### Ảnh 03 – GET chi tiết công việc
 
 Truy vấn công việc bằng MongoDB ObjectId và hiển thị dữ liệu chi tiết.
 
-![GET chi tiết](evidence/03_GET_ChiTietCongViec.png)
+![GET chi tiết](images/03_GET_ChiTietCongViec.png)
 
 ### Ảnh 04 – PUT cập nhật công việc
 
 Cập nhật tiêu đề, mô tả, mức độ ưu tiên và trạng thái công việc.
 
-![PUT cập nhật](evidence/04_PUT_CapNhatCongViec.png)
+![PUT cập nhật](images/04_PUT_CapNhatCongViec.png)
 
 ### Ảnh 05 – DELETE xóa công việc
 
 Xóa công việc dựa trên ID, trả về kết quả thành công.
 
-![DELETE xóa công việc](evidence/05_DELETE_XoaCongViec.png)
+![DELETE xóa công việc](images/05_DELETE_XoaCongViec.png)
 
 ### Ảnh 06 – Lọc công việc đã hoàn thành
 
@@ -201,7 +201,7 @@ Kiểm thử endpoint:
 
 `GET /api/tasks?status=completed`
 
-![Lọc hoàn thành](evidence/06_GET_LocHoanThanh.png)
+![Lọc hoàn thành](images/06_GET_LocHoanThanh.png)
 
 ### Ảnh 07 – Lọc công việc ưu tiên cao
 
@@ -209,25 +209,25 @@ Kiểm thử endpoint:
 
 `GET /api/tasks?priority=high`
 
-![Lọc ưu tiên cao](evidence/07_GET_LocUuTienCao.png)
+![Lọc ưu tiên cao](images/07_GET_LocUuTienCao.png)
 
 ### Ảnh 08 – Kiểm tra dữ liệu không hợp lệ
 
 Kiểm thử POST với dữ liệu không đáp ứng điều kiện kiểm tra, hệ thống trả về HTTP 400 Bad Request.
 
-![Dữ liệu không hợp lệ](evidence/08_POST_DuLieuKhongHopLe.png)
+![Dữ liệu không hợp lệ](images/08_POST_DuLieuKhongHopLe.png)
 
 ### Ảnh 09 – Kiểm tra công việc không tồn tại
 
 Truy vấn ID không tồn tại, hệ thống trả về HTTP 404 Not Found.
 
-![Không tìm thấy công việc](evidence/09_GET_KhongTimThay.png)
+![Không tìm thấy công việc](images/09_GET_KhongTimThay.png)
 
 ### Ảnh 10 – Server kết nối MongoDB trên localhost
 
 Terminal hiển thị kết nối MongoDB thành công và máy chủ THIÊN TASK API đang hoạt động.
 
-![Server MongoDB](evidence/10_Server_MongoDB.png)
+![Server MongoDB](images/10_Server_MongoDB.png)
 
 ## 9. Triển khai ứng dụng trên free hosting Render
 
@@ -268,13 +268,13 @@ Your service is live
 
 Render hiển thị trạng thái `Deploy succeeded | Live`.
 
-![Render Deploy](evidence/11_Render_Deploy.png)
+![Render Deploy](images/11_Render_Deploy.png)
 
 ### Ảnh 12 – API hoạt động trên Render
 
 Kiểm tra endpoint `/api/tasks` bằng đường link đã triển khai.
 
-![Render API](evidence/12_Render_API.png)
+![Render API](images/12_Render_API.png)
 
 ## 10. Đường link ứng dụng
 
